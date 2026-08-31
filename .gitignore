@@ -3,7 +3,4 @@ __pycache__/
 *.npy
 .cache/
 *.pyc
-data/
-*.pth
 *.pt
-setup_env.ps1
